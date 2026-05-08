@@ -1,0 +1,9 @@
+{
+  "/(main)/admin/dashboard/page": "app/(main)/admin/dashboard/page.js",
+  "/(main)/admin/settings/page": "app/(main)/admin/settings/page.js",
+  "/(main)/customer/dashboard/page": "app/(main)/customer/dashboard/page.js",
+  "/auth/signin/page": "app/auth/signin/page.js",
+  "/auth/signup/page": "app/auth/signup/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/page": "app/page.js"
+}
